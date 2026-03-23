@@ -1,0 +1,1791 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Ioannis Lagos | Product Operations Engineer | TechOps Manager | Athens
+      Greece
+    </title>
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta
+      name="description"
+      content="Product Operations Engineer &amp; TechOps Manager με 4+ χρόνια εμπειρίας στην Intale (retail SaaS, Αθήνα). Εξειδίκευση σε SaaS implementation, SQL data operations, enterprise onboarding, campaign configuration και production stability. Remote/Hybrid EU."
+    />
+    <meta
+      name="keywords"
+      content="Ioannis Lagos, Γιάννης Λάγος, Product Operations Engineer, TechOps Manager, SaaS Implementation, SQL, Data Operations, Enterprise Onboarding, Retail SaaS, Athens Greece, Product Ops, Campaign Logic, Multi-tenant Platform"
+    />
+    <meta name="author" content="Ioannis Lagos" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://ioannis-lagos.github.io" />
+    <meta
+      property="og:title"
+      content="Ioannis Lagos | Product Operations Engineer | TechOps Manager | Athens Greece"
+    />
+    <meta
+      property="og:description"
+      content="Product Operations Engineer &amp; TechOps Manager με 4+ χρόνια στην Intale (retail SaaS). Εξειδίκευση σε SQL, data ops, enterprise onboarding και SaaS platforms. Remote/Hybrid EU."
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://ioannis-lagos.github.io" />
+    <meta property="og:site_name" content="Ioannis Lagos" />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Ioannis Lagos | Product Operations Engineer | TechOps Manager"
+    />
+    <meta
+      name="twitter:description"
+      content="Product Operations Engineer &amp; TechOps Manager με 4+ χρόνια στην Intale. SQL, data ops &amp; enterprise onboarding specialist. Remote EU."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ioannis Lagos",
+        "alternateName": "Γιάννης Λάγος",
+        "jobTitle": "Product Operations Engineer &amp; TechOps Manager",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Intale",
+          "location": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Athens",
+              "addressCountry": "GR"
+            }
+          }
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Athens",
+          "addressCountry": "GR"
+        },
+        "email": "ioannislagos88@gmail.com",
+        "url": "https://ioannis-lagos.github.io",
+        "sameAs": ["https://www.linkedin.com/in/ioannis-lagos"],
+        "knowsAbout": [
+          "Product Operations",
+          "SaaS Platform Implementation",
+          "SQL Data Operations",
+          "Enterprise Client Onboarding",
+          "Campaign Logic Configuration",
+          "Multi-tenant Systems",
+          "Production Troubleshooting"
+        ],
+        "knowsLanguage": [
+          { "@type": "Language", "name": "Greek" },
+          { "@type": "Language", "name": "English" }
+        ],
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Python for Data Science, AI &amp; Development",
+            "credentialIssuedBy": { "@type": "Organization", "name": "IBM" }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Google IT Support Professional Certificate",
+            "credentialIssuedBy": { "@type": "Organization", "name": "Google" }
+          }
+        ]
+      }
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "DM Sans", sans-serif;
+        font-size: 16px;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+        background: #f0f4f8;
+        color: #0d1b2a;
+        transition:
+          background 0.3s,
+          color 0.3s;
+      }
+      body.dark {
+        background: #0a0f1a;
+        color: #e6edf3;
+      }
+
+      /* NAV */
+      nav {
+        position: sticky;
+        top: 0;
+        background: rgba(240, 244, 248, 0.92);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(15, 45, 74, 0.1);
+        z-index: 100;
+        padding: 0 2rem;
+        transition:
+          background 0.3s,
+          border-color 0.3s;
+      }
+      body.dark nav {
+        background: rgba(10, 15, 26, 0.92);
+        border-bottom-color: rgba(77, 158, 232, 0.1);
+      }
+      .nav-inner {
+        max-width: 920px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        height: 58px;
+        gap: 1.5rem;
+      }
+      .nav-links {
+        display: flex;
+        gap: 1.75rem;
+        list-style: none;
+      }
+      .nav-links a {
+        font-size: 13.5px;
+        color: #3d5a7a;
+        text-decoration: none;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+        transition: color 0.2s;
+      }
+      body.dark .nav-links a {
+        color: #8b949e;
+      }
+      .nav-links a:hover {
+        color: #0f2d4a;
+      }
+      body.dark .nav-links a:hover {
+        color: #4d9ee8;
+      }
+
+      .nav-controls {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      /* LANG TOGGLE */
+      .lang-toggle {
+        display: flex;
+        align-items: center;
+        background: rgba(15, 45, 74, 0.07);
+        border-radius: 100px;
+        padding: 3px;
+        gap: 2px;
+        border: 1px solid rgba(15, 45, 74, 0.12);
+        transition:
+          background 0.3s,
+          border-color 0.3s;
+      }
+      body.dark .lang-toggle {
+        background: rgba(77, 158, 232, 0.08);
+        border-color: rgba(77, 158, 232, 0.15);
+      }
+      .lang-btn {
+        font-size: 11px;
+        font-weight: 600;
+        font-family: "DM Mono", monospace;
+        color: #6b8fa8;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 3px 9px;
+        border-radius: 100px;
+        transition: all 0.2s;
+        letter-spacing: 0.05em;
+      }
+      .lang-btn.active {
+        background: #0f2d4a;
+        color: #ffffff;
+      }
+      body.dark .lang-btn {
+        color: #586069;
+      }
+      body.dark .lang-btn.active {
+        background: #4d9ee8;
+        color: #0a0f1a;
+      }
+
+      /* THEME TOGGLE */
+      .theme-toggle {
+        width: 50px;
+        height: 26px;
+        background: rgba(15, 45, 74, 0.12);
+        border-radius: 100px;
+        border: 1px solid rgba(15, 45, 74, 0.15);
+        cursor: pointer;
+        position: relative;
+        transition: background 0.3s;
+        flex-shrink: 0;
+      }
+      body.dark .theme-toggle {
+        background: rgba(77, 158, 232, 0.1);
+        border-color: rgba(77, 158, 232, 0.2);
+      }
+      .toggle-thumb {
+        width: 20px;
+        height: 20px;
+        background: #fff;
+        border-radius: 50%;
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 11px;
+        transition:
+          transform 0.3s,
+          background 0.3s;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+        color: #f97316;
+      }
+      body.dark .toggle-thumb {
+        transform: translateX(24px);
+        background: #1c2a3a;
+        color: #fbbf24;
+      }
+
+      section {
+        padding: 5rem 2rem;
+      }
+      .container {
+        max-width: 920px;
+        margin: 0 auto;
+      }
+
+      /* HERO */
+      #hero {
+        padding: 7rem 2rem 5.5rem;
+        background: linear-gradient(
+          135deg,
+          #e8f0f8 0%,
+          #d6e5f5 40%,
+          #e0edf8 100%
+        );
+        transition: background 0.3s;
+      }
+      body.dark #hero {
+        background: linear-gradient(
+          135deg,
+          #0a0f1a 0%,
+          #0d1827 50%,
+          #0a0f1a 100%
+        );
+      }
+
+      h1 {
+        font-size: clamp(2.2rem, 5vw, 3.4rem);
+        font-weight: 600;
+        line-height: 1.12;
+        letter-spacing: -0.035em;
+        margin-bottom: 1rem;
+        color: #0f2d4a;
+        transition: color 0.3s;
+      }
+      body.dark h1 {
+        color: #e6edf3;
+      }
+      body.dark h1 span {
+        color: #4d9ee8;
+      }
+      .hero-role {
+        display: inline-block;
+        font-size: 14px;
+        font-weight: 500;
+        color: #1565c0;
+        font-family: "DM Mono", monospace;
+        margin-bottom: 1.25rem;
+        letter-spacing: 0.02em;
+        transition: color 0.3s;
+      }
+      body.dark .hero-role {
+        color: #4d9ee8;
+      }
+      .hero-subtitle {
+        font-size: 1.05rem;
+        color: #3d5a7a;
+        max-width: 540px;
+        margin-bottom: 2.25rem;
+        font-weight: 300;
+        line-height: 1.85;
+        transition: color 0.3s;
+      }
+      body.dark .hero-subtitle {
+        color: #8b949e;
+      }
+      .hero-actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: #0f2d4a;
+        color: #fff;
+        padding: 11px 24px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 600;
+        text-decoration: none;
+        transition:
+          background 0.2s,
+          opacity 0.2s;
+        letter-spacing: 0.01em;
+      }
+      body.dark .btn-primary {
+        background: #4d9ee8;
+        color: #0a0f1a;
+      }
+      .btn-primary:hover {
+        opacity: 0.88;
+      }
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(255, 255, 255, 0.6);
+        color: #0f2d4a;
+        padding: 11px 24px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 500;
+        text-decoration: none;
+        border: 1px solid rgba(15, 45, 74, 0.2);
+        backdrop-filter: blur(8px);
+        transition: all 0.2s;
+      }
+      body.dark .btn-secondary {
+        color: #e6edf3;
+        background: rgba(77, 158, 232, 0.08);
+        border-color: rgba(77, 158, 232, 0.2);
+      }
+      .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.85);
+        border-color: #1565c0;
+      }
+      body.dark .btn-secondary:hover {
+        background: rgba(77, 158, 232, 0.15);
+        border-color: #4d9ee8;
+      }
+
+      .section-label {
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #1565c0;
+        margin-bottom: 0.4rem;
+        font-family: "DM Mono", monospace;
+        transition: color 0.3s;
+      }
+      body.dark .section-label {
+        color: #4d9ee8;
+      }
+      .section-title {
+        font-size: 1.8rem;
+        font-weight: 600;
+        letter-spacing: -0.025em;
+        margin-bottom: 0.5rem;
+        color: #0f2d4a;
+        transition: color 0.3s;
+      }
+      body.dark .section-title {
+        color: #e6edf3;
+      }
+      .section-desc {
+        font-size: 15px;
+        color: #3d5a7a;
+        max-width: 500px;
+        margin-bottom: 3rem;
+        font-weight: 300;
+        transition: color 0.3s;
+      }
+      body.dark .section-desc {
+        color: #8b949e;
+      }
+
+      /* KPIs */
+      #kpis {
+        background: linear-gradient(
+          135deg,
+          #d6e5f5 0%,
+          #c8dcf0 50%,
+          #d0e3f5 100%
+        );
+        transition: background 0.3s;
+      }
+      body.dark #kpis {
+        background: linear-gradient(
+          135deg,
+          #0a0f1a 0%,
+          #0e1a2b 50%,
+          #0a0f1a 100%
+        );
+      }
+      .kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+        gap: 14px;
+      }
+      .kpi-card {
+        background: rgba(255, 255, 255, 0.65);
+        border: 1px solid rgba(21, 101, 192, 0.15);
+        border-radius: 14px;
+        padding: 1.5rem;
+        position: relative;
+        overflow: hidden;
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        transition:
+          border-color 0.2s,
+          box-shadow 0.2s,
+          transform 0.2s,
+          background 0.3s;
+      }
+      body.dark .kpi-card {
+        background: rgba(20, 32, 50, 0.6);
+        border-color: rgba(77, 158, 232, 0.12);
+      }
+      .kpi-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: linear-gradient(90deg, #1565c0, #2196f3);
+        opacity: 0.8;
+      }
+      body.dark .kpi-card::before {
+        background: linear-gradient(90deg, #4d9ee8, #7db8ee);
+      }
+      .kpi-card:hover {
+        border-color: #1565c0;
+        box-shadow: 0 8px 28px rgba(21, 101, 192, 0.16);
+        transform: translateY(-3px);
+      }
+      body.dark .kpi-card:hover {
+        border-color: #4d9ee8;
+        box-shadow: 0 8px 28px rgba(77, 158, 232, 0.18);
+      }
+      .kpi-number {
+        font-size: 2.1rem;
+        font-weight: 600;
+        color: #0f2d4a;
+        letter-spacing: -0.03em;
+        line-height: 1;
+        margin-bottom: 8px;
+        font-family: "DM Mono", monospace;
+        transition: color 0.3s;
+      }
+      body.dark .kpi-number {
+        color: #4d9ee8;
+      }
+      .kpi-label {
+        font-size: 13px;
+        color: #3d5a7a;
+        line-height: 1.5;
+        transition: color 0.3s;
+      }
+      body.dark .kpi-label {
+        color: #8b949e;
+      }
+
+      /* ABOUT */
+      #about {
+        background: #eef4fa;
+        transition: background 0.3s;
+      }
+      body.dark #about {
+        background: #0a0f1a;
+      }
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        align-items: start;
+      }
+      .about-text p {
+        color: #3d5a7a;
+        font-size: 15px;
+        margin-bottom: 1rem;
+        font-weight: 300;
+        line-height: 1.85;
+        transition: color 0.3s;
+      }
+      body.dark .about-text p {
+        color: #8b949e;
+      }
+      .about-meta {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .meta-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 1rem 1.25rem;
+        background: rgba(255, 255, 255, 0.7);
+        border: 1px solid rgba(21, 101, 192, 0.12);
+        border-radius: 12px;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        transition:
+          border-color 0.2s,
+          box-shadow 0.2s,
+          transform 0.2s,
+          background 0.3s;
+      }
+      body.dark .meta-item {
+        background: rgba(20, 32, 50, 0.6);
+        border-color: rgba(77, 158, 232, 0.1);
+      }
+      .meta-item:hover {
+        border-color: #1565c0;
+        box-shadow: 0 4px 18px rgba(21, 101, 192, 0.1);
+        transform: translateX(4px);
+      }
+      body.dark .meta-item:hover {
+        border-color: #4d9ee8;
+        box-shadow: 0 4px 18px rgba(77, 158, 232, 0.12);
+      }
+      .meta-icon {
+        width: 34px;
+        height: 34px;
+        background: rgba(21, 101, 192, 0.1);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        font-size: 15px;
+        transition: background 0.3s;
+      }
+      body.dark .meta-icon {
+        background: rgba(77, 158, 232, 0.1);
+      }
+      .meta-label {
+        font-size: 10.5px;
+        color: #6b8fa8;
+        font-weight: 600;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        font-family: "DM Mono", monospace;
+        transition: color 0.3s;
+      }
+      body.dark .meta-label {
+        color: #586069;
+      }
+      .meta-value {
+        font-size: 14px;
+        color: #0f2d4a;
+        font-weight: 500;
+        margin-top: 2px;
+        transition: color 0.3s;
+      }
+      body.dark .meta-value {
+        color: #e6edf3;
+      }
+
+      /* SKILLS */
+      #skills {
+        background: linear-gradient(
+          135deg,
+          #d6e5f5 0%,
+          #c8dcf0 50%,
+          #d0e3f5 100%
+        );
+        transition: background 0.3s;
+      }
+      body.dark #skills {
+        background: linear-gradient(
+          135deg,
+          #0a0f1a 0%,
+          #0e1a2b 50%,
+          #0a0f1a 100%
+        );
+      }
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 14px;
+      }
+      .skill-card {
+        background: rgba(255, 255, 255, 0.65);
+        border: 1px solid rgba(21, 101, 192, 0.14);
+        border-radius: 14px;
+        padding: 1.25rem 1.5rem;
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        transition:
+          border-color 0.2s,
+          box-shadow 0.2s,
+          transform 0.2s,
+          background 0.3s;
+      }
+      body.dark .skill-card {
+        background: rgba(20, 32, 50, 0.6);
+        border-color: rgba(77, 158, 232, 0.1);
+      }
+      .skill-card:hover {
+        border-color: #1565c0;
+        box-shadow: 0 8px 28px rgba(21, 101, 192, 0.12);
+        transform: translateY(-3px);
+      }
+      body.dark .skill-card:hover {
+        border-color: #4d9ee8;
+        box-shadow: 0 8px 28px rgba(77, 158, 232, 0.14);
+      }
+      .skill-card-title {
+        font-size: 11.5px;
+        font-weight: 600;
+        color: #1565c0;
+        margin-bottom: 12px;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        font-family: "DM Mono", monospace;
+        transition: color 0.3s;
+      }
+      body.dark .skill-card-title {
+        color: #4d9ee8;
+      }
+      .skill-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .tag {
+        font-size: 12px;
+        background: rgba(21, 101, 192, 0.08);
+        color: #0f2d4a;
+        border: 1px solid rgba(21, 101, 192, 0.18);
+        border-radius: 6px;
+        padding: 3px 10px;
+        transition: all 0.3s;
+      }
+      body.dark .tag {
+        background: rgba(77, 158, 232, 0.08);
+        color: #7db8ee;
+        border-color: rgba(77, 158, 232, 0.2);
+      }
+
+      /* EXPERIENCE */
+      #experience {
+        background: #eef4fa;
+        transition: background 0.3s;
+      }
+      body.dark #experience {
+        background: #0a0f1a;
+      }
+      .timeline {
+        position: relative;
+        padding-left: 2rem;
+      }
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 6px;
+        top: 8px;
+        bottom: 8px;
+        width: 1px;
+        background: rgba(21, 101, 192, 0.2);
+        transition: background 0.3s;
+      }
+      body.dark .timeline::before {
+        background: rgba(77, 158, 232, 0.15);
+      }
+      .timeline-item {
+        position: relative;
+        margin-bottom: 2.5rem;
+      }
+      .timeline-item::before {
+        content: "";
+        position: absolute;
+        left: -1.65rem;
+        top: 8px;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #1565c0;
+        border: 2px solid #eef4fa;
+        box-shadow: 0 0 0 1px #1565c0;
+        transition: all 0.3s;
+      }
+      body.dark .timeline-item::before {
+        background: #4d9ee8;
+        border-color: #0a0f1a;
+        box-shadow: 0 0 0 1px #4d9ee8;
+      }
+      .timeline-item.past::before {
+        background: rgba(21, 101, 192, 0.25);
+        box-shadow: 0 0 0 1px rgba(21, 101, 192, 0.25);
+      }
+      body.dark .timeline-item.past::before {
+        background: #1c2a3a;
+        box-shadow: 0 0 0 1px #2a3448;
+      }
+      .timeline-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 4px;
+        margin-bottom: 4px;
+      }
+      .timeline-title {
+        font-size: 15px;
+        font-weight: 600;
+        color: #0f2d4a;
+        transition: color 0.3s;
+      }
+      body.dark .timeline-title {
+        color: #e6edf3;
+      }
+      .timeline-date {
+        font-size: 12px;
+        color: #6b8fa8;
+        font-family: "DM Mono", monospace;
+        white-space: nowrap;
+        transition: color 0.3s;
+      }
+      body.dark .timeline-date {
+        color: #586069;
+      }
+      .timeline-company {
+        font-size: 13px;
+        color: #1565c0;
+        font-weight: 500;
+        margin-bottom: 10px;
+        font-family: "DM Mono", monospace;
+        transition: color 0.3s;
+      }
+      body.dark .timeline-company {
+        color: #4d9ee8;
+      }
+      .timeline-bullets {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .timeline-bullets li {
+        font-size: 13.5px;
+        color: #3d5a7a;
+        padding-left: 14px;
+        position: relative;
+        line-height: 1.65;
+        font-weight: 300;
+        transition: color 0.3s;
+      }
+      body.dark .timeline-bullets li {
+        color: #8b949e;
+      }
+      .timeline-bullets li::before {
+        content: "—";
+        position: absolute;
+        left: 0;
+        color: rgba(21, 101, 192, 0.3);
+        font-size: 11px;
+        top: 2px;
+      }
+      body.dark .timeline-bullets li::before {
+        content: "\203A";
+        color: rgba(77, 158, 232, 0.45);
+        font-size: 14px;
+        top: 0;
+      }
+
+      /* CERTIFICATIONS */
+      #certifications {
+        background: linear-gradient(
+          135deg,
+          #d6e5f5 0%,
+          #c8dcf0 50%,
+          #d0e3f5 100%
+        );
+        transition: background 0.3s;
+      }
+      body.dark #certifications {
+        background: linear-gradient(
+          135deg,
+          #0a0f1a 0%,
+          #0e1a2b 50%,
+          #0a0f1a 100%
+        );
+      }
+      .certs-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+        gap: 12px;
+      }
+      .cert-card {
+        background: rgba(255, 255, 255, 0.65);
+        border: 1px solid rgba(21, 101, 192, 0.14);
+        border-radius: 12px;
+        padding: 1rem 1.25rem;
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        text-decoration: none;
+        color: inherit;
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        transition:
+          border-color 0.2s,
+          box-shadow 0.2s,
+          transform 0.2s,
+          background 0.3s;
+      }
+      body.dark .cert-card {
+        background: rgba(20, 32, 50, 0.6);
+        border-color: rgba(77, 158, 232, 0.1);
+      }
+      .cert-card:hover {
+        border-color: #1565c0;
+        box-shadow: 0 6px 22px rgba(21, 101, 192, 0.12);
+        transform: translateY(-2px);
+      }
+      body.dark .cert-card:hover {
+        border-color: #4d9ee8;
+        box-shadow: 0 6px 22px rgba(77, 158, 232, 0.14);
+      }
+      .cert-badge {
+        width: 36px;
+        height: 36px;
+        background: rgba(21, 101, 192, 0.1);
+        border: 1px solid rgba(21, 101, 192, 0.2);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        font-size: 11px;
+        font-weight: 700;
+        color: #1565c0;
+        font-family: "DM Mono", monospace;
+        transition: all 0.3s;
+      }
+      body.dark .cert-badge {
+        background: rgba(77, 158, 232, 0.1);
+        border-color: rgba(77, 158, 232, 0.2);
+        color: #4d9ee8;
+      }
+      .cert-name {
+        font-size: 13px;
+        font-weight: 500;
+        color: #0f2d4a;
+        line-height: 1.4;
+        transition: color 0.3s;
+      }
+      body.dark .cert-name {
+        color: #e6edf3;
+      }
+      .cert-issuer {
+        font-size: 12px;
+        color: #6b8fa8;
+        margin-top: 3px;
+        transition: color 0.3s;
+      }
+      body.dark .cert-issuer {
+        color: #586069;
+      }
+
+      /* CONTACT */
+      #contact {
+        background: #eef4fa;
+        transition: background 0.3s;
+      }
+      body.dark #contact {
+        background: #0a0f1a;
+      }
+      .contact-card {
+        background: linear-gradient(135deg, #0f2d4a 0%, #1565c0 100%);
+        border-radius: 18px;
+        padding: 3.5rem 3rem;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      body.dark .contact-card {
+        background: linear-gradient(135deg, #0e1a2b 0%, #1c2a3a 100%);
+        border: 1px solid rgba(77, 158, 232, 0.15);
+      }
+      body.dark .contact-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, #4d9ee8, transparent);
+        opacity: 0.6;
+      }
+      .contact-card h2 {
+        font-size: 1.9rem;
+        font-weight: 600;
+        letter-spacing: -0.025em;
+        margin-bottom: 0.75rem;
+        color: #fff;
+      }
+      .contact-card p {
+        font-size: 15px;
+        color: rgba(255, 255, 255, 0.65);
+        margin-bottom: 2rem;
+        font-weight: 300;
+      }
+      body.dark .contact-card p {
+        color: #8b949e;
+      }
+      .contact-links {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .contact-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff;
+        padding: 11px 22px;
+        border-radius: 9px;
+        font-size: 14px;
+        font-weight: 500;
+        text-decoration: none;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        transition:
+          background 0.2s,
+          box-shadow 0.2s;
+        backdrop-filter: blur(8px);
+      }
+      body.dark .contact-link {
+        background: rgba(77, 158, 232, 0.12);
+        color: #4d9ee8;
+        border-color: rgba(77, 158, 232, 0.25);
+      }
+      .contact-link:hover {
+        background: rgba(255, 255, 255, 0.22);
+        box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+      }
+      body.dark .contact-link:hover {
+        background: rgba(77, 158, 232, 0.2);
+        box-shadow: 0 4px 18px rgba(77, 158, 232, 0.15);
+      }
+
+      footer {
+        border-top: 1px solid rgba(21, 101, 192, 0.1);
+        padding: 2rem;
+        text-align: center;
+        font-size: 13px;
+        color: #6b8fa8;
+        font-family: "DM Mono", monospace;
+        transition:
+          border-color 0.3s,
+          color 0.3s;
+      }
+      body.dark footer {
+        border-top-color: rgba(77, 158, 232, 0.08);
+        color: #586069;
+      }
+
+      @media (max-width: 640px) {
+        .about-grid {
+          grid-template-columns: 1fr;
+        }
+        .nav-links {
+          display: none;
+        }
+        section {
+          padding: 3.5rem 1.25rem;
+        }
+        #hero {
+          padding: 5rem 1.25rem 3.5rem;
+        }
+        .contact-card {
+          padding: 2.5rem 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="nav-inner">
+        <ul class="nav-links">
+          <li><a href="#about" data-en="About" data-gr="Προφίλ">About</a></li>
+          <li>
+            <a href="#kpis" data-en="Impact" data-gr="Επιτεύγματα">Impact</a>
+          </li>
+          <li>
+            <a href="#skills" data-en="Skills" data-gr="Δεξιότητες">Skills</a>
+          </li>
+          <li>
+            <a href="#experience" data-en="Experience" data-gr="Εμπειρία"
+              >Experience</a
+            >
+          </li>
+          <li>
+            <a href="#contact" data-en="Contact" data-gr="Επικοινωνία"
+              >Contact</a
+            >
+          </li>
+        </ul>
+        <div class="nav-controls">
+          <div class="lang-toggle">
+            <button class="lang-btn active" id="btnEN" onclick="setLang('en')">
+              EN
+            </button>
+            <button class="lang-btn" id="btnGR" onclick="setLang('gr')">
+              GR
+            </button>
+          </div>
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            <span class="toggle-thumb" id="toggleThumb">&#9728;</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="container">
+        <div class="hero-role">Product Operations Engineer</div>
+        <h1>Ioannis <span>Lagos</span></h1>
+        <p
+          class="hero-subtitle"
+          data-en="Product Operations Engineer with 4+ years at a retail SaaS company in Athens — specializing in platform implementation, data operations and enterprise client management."
+          data-gr="Επαγγελματίας Product Operations με 4+ χρόνια εμπειρίας σε εταιρία SaaS λιανικού εμπορίου στην Αθήνα — εξειδίκευση σε υλοποίηση πλατφορμών, διαχείριση δεδομένων και διαχείριση enterprise πελατών."
+        >
+          Product Operations Engineer with 4+ years at a retail SaaS company in
+          Athens — specializing in platform implementation, data operations and
+          enterprise client management.
+        </p>
+        <div class="hero-actions">
+          <a
+            href="mailto:ioannislagos88@gmail.com"
+            class="btn-primary"
+            data-en="Get in touch"
+            data-gr="Επικοινωνία"
+            >Get in touch</a
+          >
+          <a
+            href="https://www.linkedin.com/in/ioannis-lagos"
+            target="_blank"
+            class="btn-secondary"
+            data-en="LinkedIn Profile"
+            data-gr="LinkedIn"
+            >LinkedIn Profile</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- KPIs -->
+    <section id="kpis">
+      <div class="container">
+        <p class="section-label" data-en="// impact" data-gr="// ΑΝΤΙΚΤΥΠΟ">
+          // impact
+        </p>
+        <h2
+          class="section-title"
+          data-en="By the numbers"
+          data-gr="Σε αριθμούς"
+        >
+          By the numbers
+        </h2>
+        <p
+          class="section-desc"
+          data-en="Measurable outcomes across 4+ years in enterprise platform operations."
+          data-gr="Μετρήσιμα αποτελέσματα από 4+ χρόνια στη λειτουργία επιχειρηματικών πλατφορμών."
+        >
+          Measurable outcomes across 4+ years in enterprise platform operations.
+        </p>
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-number">+189%</div>
+            <div
+              class="kpi-label"
+              data-en="Enterprise network growth — 3xx to 9xx+ active terminals"
+              data-gr="Ανάπτυξη του δικτύου μεγάλου εταιρικού πελάτη από 3xx σε 9xx+ ενεργά τερματικά"
+            >
+              Enterprise network growth — 3xx to 9xx+ active terminals
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-number">9</div>
+            <div
+              class="kpi-label"
+              data-en="Client sales networks managed end-to-end, 4 built from scratch"
+              data-gr="Διαχείριση λειτουργιών 9 δικτύων σημείων εταιρικού πελάτη — από ενεργοποίηση έως υποστήριξη"
+            >
+              Client sales networks managed end-to-end, 4 built from scratch
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-number">4</div>
+            <div
+              class="kpi-label"
+              data-en="Enterprise FMCG brands onboarded on retail promotional platform with independent campaign networks"
+              data-gr="Project δημιουργίας δικτύων λιανικής με ενσωμάτωση προωθητικών ενεργειών από μεγάλα brands"
+            >
+              Enterprise FMCG brands onboarded on retail promotional platform
+              with independent campaign networks
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-number">75%+</div>
+            <div
+              class="kpi-label"
+              data-en="Reduction in client onboarding time — from 3–4 days to under 24h"
+              data-gr="Μείωση χρόνου ενεργοποιήσεων σημείων σε loyalty schema από 3–4 ημέρες σε &lt;24 ώρες"
+            >
+              Reduction in client onboarding time — from 3–4 days to under 24h
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-number">~39%</div>
+            <div
+              class="kpi-label"
+              data-en="Reduction in recurring support tickets through structured documentation"
+              data-gr="Μείωση επαναλαμβανόμενων tickets μέσω documentation &amp; manuals"
+            >
+              Reduction in recurring support tickets through structured
+              documentation
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-number">1yr+</div>
+            <div
+              class="kpi-label"
+              data-en="SQL datafix workflows applied in production across multi-tenant environments"
+              data-gr="1+ έτος hands-on εμπειρίας σε SQL επεμβάσεις δεδομένων σε production περιβάλλον"
+            >
+              SQL datafix workflows applied in production across multi-tenant
+              environments
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <p class="section-label" data-en="// about" data-gr="// ΠΡΟΦΙΛ">
+          // about
+        </p>
+        <h2 class="section-title" data-en="Who I am" data-gr="Σχετικά με εμένα">
+          Who I am
+        </h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p
+              data-en="I work at the intersection of Product, Engineering and Data — maintaining product data integrity across a multi-tenant retail commerce platform, configuring promotional campaign logic and troubleshooting across a cloud-local architecture to keep production environments stable."
+              data-gr="Δραστηριοποιούμαι στον συνδυασμό Product, Engineering και Data, διασφαλίζοντας την ακεραιότητα των δεδομένων σε multi-tenant πλατφόρμα λιανικού εμπορίου. Παράλληλα, ρυθμίζω τη λογική προωθητικών ενεργειών και επιλύω τεχνικά ζητήματα σε cloud-local αρχιτεκτονική, διατηρώντας τη σταθερότητα των production περιβαλλόντων."
+            >
+              I work at the intersection of Product, Engineering and Data —
+              maintaining product data integrity across a multi-tenant retail
+              commerce platform, configuring promotional campaign logic and
+              troubleshooting across a cloud-local architecture to keep
+              production environments stable.
+            </p>
+            <p
+              data-en="Over the past 4+ years I've scaled a major enterprise client's network by +189%, owned the full lifecycle of 9 sales networks and led the technical rollout of a new SaaS platform across multiple enterprise deployments."
+              data-gr="Τα τελευταία 4+ χρόνια: ανέπτυξα το δίκτυο μεγάλου εταιρικού πελάτη κατά +189%, διαχειρίστηκα τον πλήρη κύκλο λειτουργίας 9 δικτύων πωλήσεων και συμμετείχα στην τεχνική υλοποίηση νέας SaaS πλατφόρμας σε πολλαπλά enterprise deployments."
+            >
+              Over the past 4+ years I've scaled a major enterprise client's
+              network by +189%, owned the full lifecycle of 9 sales networks and
+              led the technical rollout of a new SaaS platform across multiple
+              enterprise deployments.
+            </p>
+            <p
+              data-en="Currently deepening my SQL and API skills through hands-on production work and ongoing self-study."
+              data-gr="Παράλληλα, εμβαθύνω τις γνώσεις μου σε SQL και APIs μέσα από πρακτική εφαρμογή σε production περιβάλλον και διαρκή εκμάθηση."
+            >
+              Currently deepening my SQL and API skills through hands-on
+              production work and ongoing self-study.
+            </p>
+          </div>
+          <div class="about-meta">
+            <div class="meta-item">
+              <div class="meta-icon">&#128205;</div>
+              <div>
+                <div class="meta-label" data-en="Location" data-gr="ΤΟΠΟΘΕΣΙΑ">
+                  Location
+                </div>
+                <div class="meta-value">Athens, Greece (EU)</div>
+              </div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-icon">&#128188;</div>
+              <div>
+                <div
+                  class="meta-label"
+                  data-en="Current Role"
+                  data-gr="ΤΡΕΧΩΝ ΡΟΛΟΣ"
+                >
+                  Current Role
+                </div>
+                <div class="meta-value">
+                  TechOps Manager | Product Ops &middot; Intale
+                </div>
+              </div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-icon">&#127760;</div>
+              <div>
+                <div
+                  class="meta-label"
+                  data-en="Availability"
+                  data-gr="ΔΙΑΘΕΣΙΜΟΤΗΤΑ"
+                >
+                  Availability
+                </div>
+                <div
+                  class="meta-value"
+                  data-en="Remote (EU) &middot; Hybrid (Greece)"
+                  data-gr="Απομακρυσμένα (EU) &middot; Hybrid (Ελλάδα)"
+                >
+                  Remote (EU) &middot; Hybrid (Greece)
+                </div>
+              </div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-icon">&#128483;</div>
+              <div>
+                <div class="meta-label" data-en="Languages" data-gr="ΓΛΩΣΣΕΣ">
+                  Languages
+                </div>
+                <div
+                  class="meta-value"
+                  data-en="Greek (native) &middot; English (C1)"
+                  data-gr="Ελληνικά (μητρική) &middot; Αγγλικά (C1)"
+                >
+                  Greek (native) &middot; English (C1)
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="container">
+        <p
+          class="section-label"
+          data-en="// skills"
+          data-gr="// ΕΡΓΑΛΕΙΑ & ΔΕΞΙΟΤΗΤΕΣ"
+        >
+          // skills
+        </p>
+        <h2
+          class="section-title"
+          data-en="What I work with"
+          data-gr="Τι χρησιμοποιώ"
+        >
+          What I work with
+        </h2>
+        <p
+          class="section-desc"
+          data-en="Technical and operational skills built through 4+ years in production environments."
+          data-gr="Τεχνικές και επιχειρησιακές δεξιότητες που έχω αναπτύξει μέσα από 4+ χρόνια εμπειρίας σε production περιβάλλοντα."
+        >
+          Technical and operational skills built through 4+ years in production
+          environments.
+        </p>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-title">Platform &amp; Product Ops</div>
+            <div class="skill-tags">
+              <span class="tag">SaaS Implementation</span
+              ><span class="tag">Client Onboarding</span
+              ><span class="tag">Campaign Logic Configuration</span
+              ><span class="tag">Production Readiness</span
+              ><span class="tag">QA Testing</span
+              ><span class="tag">Release Coordination</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-title">Data &amp; SQL</div>
+            <div class="skill-tags">
+              <span class="tag">MS SQL Server</span
+              ><span class="tag">Cross-schema Queries</span
+              ><span class="tag">Multi-table JOINs</span
+              ><span class="tag">UPDATE Datafixes</span
+              ><span class="tag">Duplicate Resolution</span
+              ><span class="tag">Bulk Schema Updates</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-title">Troubleshooting</div>
+            <div class="skill-tags">
+              <span class="tag">Multi-tier DB Investigation</span
+              ><span class="tag">Postman</span
+              ><span class="tag">API Inspection &amp; Troubleshooting</span
+              ><span class="tag">JSON Inspection</span
+              ><span class="tag">Browser Network Analysis</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-title">Tools &amp; Process</div>
+            <div class="skill-tags">
+              <span class="tag">Jira</span><span class="tag">Confluence</span
+              ><span class="tag">HubSpot</span><span class="tag">Excel</span
+              ><span class="tag">GitHub</span
+              ><span class="tag">Balena Cloud</span
+              ><span class="tag">Putty</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-title">Development (certified)</div>
+            <div class="skill-tags">
+              <span class="tag">Python</span><span class="tag">Node.js</span
+              ><span class="tag">React.js</span
+              ><span class="tag">Express.js</span
+              ><span class="tag">HTML/CSS/JS</span><span class="tag">Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="container">
+        <p
+          class="section-label"
+          data-en="// experience"
+          data-gr="// ΕΠΑΓΓΕΛΜΑΤΙΚΗ ΕΜΠΕΙΡΙΑ"
+        >
+          // experience
+        </p>
+        <h2
+          class="section-title"
+          data-en="Where I've worked"
+          data-gr="Πού έχω εργαστεί"
+        >
+          Where I've worked
+        </h2>
+        <p
+          class="section-desc"
+          data-en="4+ years in SaaS platform operations, from enterprise onboarding to data ops."
+          data-gr="4+ χρόνια εμπειρίας σε λειτουργία SaaS πλατφορμών — από onboarding εταιρικών πελατών έως data operations."
+        >
+          4+ years in SaaS platform operations, from enterprise onboarding to
+          data ops.
+        </p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <div class="timeline-title">TechOps Manager | Product Ops</div>
+              <div
+                class="timeline-date"
+                data-en="Sep 2023 &mdash; Present"
+                data-gr="Σεπ 2023 &mdash; Σήμερα"
+              >
+                Sep 2023 &mdash; Present
+              </div>
+            </div>
+            <div
+              class="timeline-company"
+              data-en="Intale &middot; Athens, Greece"
+              data-gr="Intale &middot; Αθήνα"
+            >
+              Intale &middot; Athens, Greece
+            </div>
+            <ul class="timeline-bullets">
+              <li
+                data-en="Scaled a major enterprise client's network +189% through end-to-end activation, cross-schema database alignment and production stability."
+                data-gr="Ανέπτυξα το δίκτυο μεγάλου εταιρικού πελάτη κατά +189% μέσω end-to-end ενεργοποιήσεων, ευθυγράμμισης δεδομένων μεταξύ βάσεων και διασφάλισης σταθερότητας production."
+              >
+                Scaled a major enterprise client's network +189% through
+                end-to-end activation, cross-schema database alignment and
+                production stability.
+              </li>
+              <li
+                data-en="Maintained product data integrity across a multi-tenant retail platform &mdash; aligning records, barcodes, categories and UIDs per client domain to ensure accurate campaign logic distribution."
+                data-gr="Διασφάλισα την ακεραιότητα δεδομένων (products, barcodes, categories, UIDs) σε multi-tenant περιβάλλον για την ορθή λειτουργία καμπανιών."
+              >
+                Maintained product data integrity across a multi-tenant retail
+                platform &mdash; aligning records, barcodes, categories and UIDs
+                per client domain to ensure accurate campaign logic
+                distribution.
+              </li>
+              <li
+                data-en="Resolved data inconsistencies using SQL workflows (cross-schema JOINs, bulk UPDATEs, duplicate UID resolution) &mdash; applied in production for 1+ year with DB Admin."
+                data-gr="Επίλυσα ασυνέπειες δεδομένων μέσω SQL workflows (JOINs μεταξύ schemas, μαζικά UPDATEs, διόρθωση duplicate UIDs) σε production περιβάλλον σε συνεργασία με DB Admin."
+              >
+                Resolved data inconsistencies using SQL workflows (cross-schema
+                JOINs, bulk UPDATEs, duplicate UID resolution) &mdash; applied
+                in production for 1+ year with DB Admin.
+              </li>
+              <li
+                data-en="Owned full lifecycle for 9 client sales networks &mdash; activation, data validation, campaign configuration and support; built 4 from scratch."
+                data-gr="Διαχειρίστηκα τον πλήρη κύκλο ζωής 9 δικτύων πωλήσεων (ενεργοποίηση, validation, configuration, υποστήριξη), δημιουργώντας 4 εξ αυτών από το μηδέν."
+              >
+                Owned full lifecycle for 9 client sales networks &mdash;
+                activation, data validation, campaign configuration and support;
+                built 4 from scratch.
+              </li>
+              <li
+                data-en="Diagnosed and resolved issues independently across a cloud-local architecture using multi-tier troubleshooting, escalating to Engineering only when required."
+                data-gr="Διέγνωσα και έλυσα τεχνικά ζητήματα σε cloud-local αρχιτεκτονική, κάνοντας escalation στο Dev team μόνο όπου απαιτήθηκε."
+              >
+                Diagnosed and resolved issues independently across a cloud-local
+                architecture using multi-tier troubleshooting, escalating to
+                Engineering only when required.
+              </li>
+              <li
+                data-en="Reduced onboarding time by 75%+ and support tickets by ~39% through structured documentation and repeatable workflows."
+                data-gr="Μείωσα τον χρόνο onboarding κατά 75%+ και τα support tickets κατά ~39% μέσω δομημένης τεκμηρίωσης και επαναχρησιμοποιήσιμων διαδικασιών."
+              >
+                Reduced onboarding time by 75%+ and support tickets by ~39%
+                through structured documentation and repeatable workflows.
+              </li>
+              <li
+                data-en="Gathered requirements and drove end-to-end approval for client-requested features, including a click-and-collect implementation."
+                data-gr="Συγκέντρωσα απαιτήσεις και οδήγησα την υλοποίηση features πελατών, όπως click-and-collect."
+              >
+                Gathered requirements and drove end-to-end approval for
+                client-requested features, including a click-and-collect
+                implementation.
+              </li>
+            </ul>
+          </div>
+          <div class="timeline-item past">
+            <div class="timeline-header">
+              <div class="timeline-title">TechOps Specialist | Enterprise</div>
+              <div
+                class="timeline-date"
+                data-en="Oct 2021 &mdash; Aug 2023"
+                data-gr="Οκτ 2021 &mdash; Αυγ 2023"
+              >
+                Oct 2021 &mdash; Aug 2023
+              </div>
+            </div>
+            <div
+              class="timeline-company"
+              data-en="Intale &middot; Athens, Greece"
+              data-gr="Intale &middot; Αθήνα"
+            >
+              Intale &middot; Athens, Greece
+            </div>
+            <ul class="timeline-bullets">
+              <li
+                data-en="Restored platform activation after a major network disruption &mdash; onboarding dozens of new accounts weekly with full product configuration, database setup and CRM provisioning."
+                data-gr="Αποκατέστησα τη λειτουργία της πλατφόρμας μετά από σημαντική διακοπή, υλοποιώντας onboarding δεκάδων νέων λογαριασμών εβδομαδιαία (product configuration, setup βάσης δεδομένων, CRM)."
+              >
+                Restored platform activation after a major network disruption
+                &mdash; onboarding dozens of new accounts weekly with full
+                product configuration, database setup and CRM provisioning.
+              </li>
+              <li
+                data-en="Owned pre-release QA and SQL data validation before every production deployment, preventing post-launch failures."
+                data-gr="Διαχειρίστηκα pre-release QA και SQL data validation πριν από κάθε production deployment, αποτρέποντας αστοχίες μετά το launch."
+              >
+                Owned pre-release QA and SQL data validation before every
+                production deployment, preventing post-launch failures.
+              </li>
+              <li
+                data-en="Investigated API inconsistencies via Postman and browser network inspection; escalated with structured reproduction steps and payload analysis."
+                data-gr="Διερεύνησα ασυνέπειες APIs μέσω Postman και browser tools, παρέχοντας τεκμηριωμένα escalations."
+              >
+                Investigated API inconsistencies via Postman and browser network
+                inspection; escalated with structured reproduction steps and
+                payload analysis.
+              </li>
+              <li
+                data-en="Built Confluence documentation and async-friendly training materials; onboarded 2 new team members."
+                data-gr="Δημιούργησα documentation στο Confluence και εκπαιδευτικό υλικό, υποστηρίζοντας την ένταξη 2 νέων μελών."
+              >
+                Built Confluence documentation and async-friendly training
+                materials; onboarded 2 new team members.
+              </li>
+            </ul>
+          </div>
+          <div class="timeline-item past">
+            <div class="timeline-header">
+              <div class="timeline-title">Order Processing Specialist</div>
+              <div
+                class="timeline-date"
+                data-en="Mar 2021 &mdash; Oct 2021"
+                data-gr="Μαρ 2021 &mdash; Οκτ 2021"
+              >
+                Mar 2021 &mdash; Oct 2021
+              </div>
+            </div>
+            <div
+              class="timeline-company"
+              data-en="&#925;&#932;&#913;&#914;&#927;&#933; &#913;.&#917;. &middot; Nea Chalkidona"
+              data-gr="ΝΤΑΒΟΥ Α.Ε. &middot; Νέα Χαλκηδόνα"
+            >
+              &#925;&#932;&#913;&#914;&#927;&#933; &#913;.&#917;. &middot; Nea
+              Chalkidona
+            </div>
+            <ul class="timeline-bullets">
+              <li
+                data-en="Handled order processing and invoicing in ERP with data validation."
+                data-gr="Διαχείριση παραγγελιών και τιμολόγησης σε ERP με έλεγχο ορθότητας δεδομένων."
+              >
+                Handled order processing and invoicing in ERP with data
+                validation.
+              </li>
+            </ul>
+          </div>
+          <div class="timeline-item past">
+            <div class="timeline-header">
+              <div class="timeline-title">IT Operations | Office Associate</div>
+              <div
+                class="timeline-date"
+                data-en="Jun 2017 &mdash; May 2019"
+                data-gr="Ιουν 2017 &mdash; Μάιος 2019"
+              >
+                Jun 2017 &mdash; May 2019
+              </div>
+            </div>
+            <div
+              class="timeline-company"
+              data-en="Cool N Fix &middot; Aigaleo"
+              data-gr="Cool N Fix &middot; Αιγάλεω"
+            >
+              Cool N Fix &middot; Aigaleo
+            </div>
+            <ul class="timeline-bullets">
+              <li
+                data-en="Diagnosed hardware/software issues and maintained technical documentation."
+                data-gr="Διάγνωση τεχνικών προβλημάτων (hardware/software) και συντήρηση τεχνικού documentation."
+              >
+                Diagnosed hardware/software issues and maintained technical
+                documentation.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications">
+      <div class="container">
+        <p
+          class="section-label"
+          data-en="// certifications"
+          data-gr="// ΠΙΣΤΟΠΟΙΗΣΕΙΣ"
+        >
+          // certifications
+        </p>
+        <h2 class="section-title">Credentials</h2>
+        <p
+          class="section-desc"
+          data-en="Formal certifications complementing hands-on operational experience."
+          data-gr="Πιστοποιήσεις που συμπληρώνουν την πρακτική μου εμπειρία."
+        >
+          Formal certifications complementing hands-on operational experience.
+        </p>
+        <div class="certs-grid">
+          <a
+            href="https://www.coursera.org/account/accomplishments/verify/9ZL5KH994M8G"
+            target="_blank"
+            class="cert-card"
+            ><div class="cert-badge">IBM</div>
+            <div>
+              <div class="cert-name">
+                Python for Data Science, AI &amp; Development
+              </div>
+              <div class="cert-issuer">
+                IBM / Coursera &middot; Jun 2024 &#8599;
+              </div>
+            </div></a
+          >
+          <a
+            href="https://www.coursera.org/account/accomplishments/verify/93JEBA7YBJ8A"
+            target="_blank"
+            class="cert-card"
+            ><div class="cert-badge">IBM</div>
+            <div>
+              <div class="cert-name">
+                Back-End Apps with Node.js and Express
+              </div>
+              <div class="cert-issuer">
+                IBM / Coursera &middot; Jun 2024 &#8599;
+              </div>
+            </div></a
+          >
+          <a
+            href="https://www.coursera.org/account/accomplishments/verify/HJE693U7VFVB"
+            target="_blank"
+            class="cert-card"
+            ><div class="cert-badge">IBM</div>
+            <div>
+              <div class="cert-name">Front-End Apps with React</div>
+              <div class="cert-issuer">
+                IBM / Coursera &middot; Jun 2024 &#8599;
+              </div>
+            </div></a
+          >
+          <a
+            href="https://www.coursera.org/account/accomplishments/verify/ZXHZ9KNPVGSN"
+            target="_blank"
+            class="cert-card"
+            ><div class="cert-badge">IBM</div>
+            <div>
+              <div class="cert-name">Getting Started with Git and GitHub</div>
+              <div class="cert-issuer">
+                IBM / Coursera &middot; May 2024 &#8599;
+              </div>
+            </div></a
+          >
+          <a
+            href="https://www.coursera.org/account/accomplishments/verify/SQWZWLHGJ8YU"
+            target="_blank"
+            class="cert-card"
+            ><div class="cert-badge">IBM</div>
+            <div>
+              <div class="cert-name">
+                Introduction to Web Development with HTML, CSS, JavaScript
+              </div>
+              <div class="cert-issuer">
+                IBM / Coursera &middot; May 2024 &#8599;
+              </div>
+            </div></a
+          >
+          <a
+            href="https://www.coursera.org/account/accomplishments/professional-cert/VNYA4JTYX8EE"
+            target="_blank"
+            class="cert-card"
+            ><div class="cert-badge">G</div>
+            <div>
+              <div class="cert-name">
+                Google IT Support Professional Certificate
+              </div>
+              <div class="cert-issuer">
+                Google / Coursera &middot; Mar 2022 &#8599;
+              </div>
+            </div></a
+          >
+          <div class="cert-card">
+            <div class="cert-badge">UM</div>
+            <div>
+              <div class="cert-name">
+                Certificate of Competency in English (ECCE)
+              </div>
+              <div class="cert-issuer">
+                University of Michigan &middot; 2012
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <h2 data-en="Say hello" data-gr="Επικοινωνία">Say hello</h2>
+          <p
+            data-en="Feel free to reach out."
+            data-gr="Θα χαρώ να συζητήσουμε."
+          >
+            Feel free to reach out.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:ioannislagos88@gmail.com" class="contact-link"
+              >&#9993; ioannislagos88@gmail.com</a
+            >
+            <a
+              href="https://www.linkedin.com/in/ioannis-lagos"
+              target="_blank"
+              class="contact-link"
+              >in LinkedIn</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>ioannis-lagos &middot; athens, greece &middot; 2026</footer>
+
+    <script>
+      (function () {
+        var body = document.body;
+        var btn = document.getElementById("themeToggle");
+        var thumb = document.getElementById("toggleThumb");
+        var btnEN = document.getElementById("btnEN");
+        var btnGR = document.getElementById("btnGR");
+        var currentLang = "en";
+
+        var savedTheme = "light";
+        try {
+          savedTheme = localStorage.getItem("il-theme") || "light";
+        } catch (e) {}
+
+        function applyTheme(t) {
+          if (t === "dark") {
+            body.classList.add("dark");
+            if (thumb) thumb.innerHTML = "&#9790;";
+          } else {
+            body.classList.remove("dark");
+            if (thumb) thumb.innerHTML = "&#9728;";
+          }
+          try {
+            localStorage.setItem("il-theme", t);
+          } catch (e) {}
+        }
+
+        applyTheme(savedTheme);
+
+        if (btn) {
+          btn.addEventListener("click", function () {
+            applyTheme(body.classList.contains("dark") ? "light" : "dark");
+          });
+        }
+
+        window.setLang = function (lang) {
+          currentLang = lang;
+          if (btnEN) btnEN.classList.toggle("active", lang === "en");
+          if (btnGR) btnGR.classList.toggle("active", lang === "gr");
+          var els = document.querySelectorAll("[data-en][data-gr]");
+          for (var i = 0; i < els.length; i++) {
+            var el = els[i];
+            var val =
+              lang === "gr"
+                ? el.getAttribute("data-gr")
+                : el.getAttribute("data-en");
+            el.innerHTML = val;
+          }
+        };
+      })();
+    </script>
+  </body>
+</html>
