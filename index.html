@@ -22,7 +22,7 @@
     />
     <meta name="author" content="Ioannis Lagos" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://ioannis-lagos.github.io" />
+    <link rel="canonical" href="https://nmx88.github.io/ioannis-lagos/" />
     <meta
       property="og:title"
       content="Ioannis Lagos | Product Operations Engineer | TechOps Manager | Athens Greece"
@@ -32,7 +32,7 @@
       content="Product Operations Engineer &amp; TechOps Manager με 4+ χρόνια στην Intale (retail SaaS). Εξειδίκευση σε SQL, data ops, enterprise onboarding και SaaS platforms. Remote/Hybrid EU."
     />
     <meta property="og:type" content="profile" />
-    <meta property="og:url" content="https://ioannis-lagos.github.io" />
+    <meta property="og:url" content="https://nmx88.github.io/ioannis-lagos/" />
     <meta property="og:site_name" content="Ioannis Lagos" />
     <meta name="twitter:card" content="summary" />
     <meta
@@ -68,7 +68,7 @@
           "addressCountry": "GR"
         },
         "email": "ioannislagos88@gmail.com",
-        "url": "https://ioannis-lagos.github.io",
+        "url": "https://nmx88.github.io/ioannis-lagos/",
         "sameAs": ["https://www.linkedin.com/in/ioannis-lagos"],
         "knowsAbout": [
           "Product Operations",
@@ -693,6 +693,178 @@
         border-color: rgba(77, 158, 232, 0.2);
       }
 
+      /* PROJECTS */
+      #projects {
+        background: #eef4fa;
+        transition: background 0.3s;
+      }
+      body.dark #projects {
+        background: #0a0f1a;
+      }
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 16px;
+      }
+      .project-card {
+        background: rgba(255, 255, 255, 0.7);
+        border: 1px solid rgba(21, 101, 192, 0.14);
+        border-radius: 16px;
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        transition:
+          border-color 0.2s,
+          box-shadow 0.2s,
+          transform 0.2s,
+          background 0.3s;
+      }
+      body.dark .project-card {
+        background: rgba(20, 32, 50, 0.6);
+        border-color: rgba(77, 158, 232, 0.1);
+      }
+      .project-card:hover {
+        border-color: #1565c0;
+        box-shadow: 0 8px 28px rgba(21, 101, 192, 0.12);
+        transform: translateY(-3px);
+      }
+      body.dark .project-card:hover {
+        border-color: #4d9ee8;
+        box-shadow: 0 8px 28px rgba(77, 158, 232, 0.14);
+      }
+      .project-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        background: rgba(21, 101, 192, 0.1);
+        border: 1px solid rgba(21, 101, 192, 0.15);
+      }
+      body.dark .project-icon {
+        background: rgba(77, 158, 232, 0.1);
+        border-color: rgba(77, 158, 232, 0.15);
+      }
+      .project-name {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #0f2d4a;
+        letter-spacing: -0.02em;
+        transition: color 0.3s;
+      }
+      body.dark .project-name {
+        color: #e6edf3;
+      }
+      .project-desc {
+        font-size: 14px;
+        color: #3d5a7a;
+        line-height: 1.7;
+        font-weight: 300;
+        flex: 1;
+        transition: color 0.3s;
+      }
+      body.dark .project-desc {
+        color: #8b949e;
+      }
+      .project-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        align-items: center;
+      }
+      .project-badge {
+        font-size: 10.5px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        font-family: "DM Mono", monospace;
+        color: #1565c0;
+        background: rgba(21, 101, 192, 0.08);
+        border: 1px solid rgba(21, 101, 192, 0.15);
+        border-radius: 100px;
+        padding: 3px 10px;
+      }
+      body.dark .project-badge {
+        color: #4d9ee8;
+        background: rgba(77, 158, 232, 0.08);
+        border-color: rgba(77, 158, 232, 0.15);
+      }
+
+      /* EDUCATION */
+      #education {
+        background: #eef4fa;
+        transition: background 0.3s;
+      }
+      body.dark #education {
+        background: #0a0f1a;
+      }
+      .edu-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 14px;
+      }
+      .edu-card {
+        background: rgba(255, 255, 255, 0.7);
+        border: 1px solid rgba(21, 101, 192, 0.14);
+        border-radius: 14px;
+        padding: 1.25rem 1.5rem;
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        transition:
+          border-color 0.2s,
+          box-shadow 0.2s,
+          transform 0.2s,
+          background 0.3s;
+      }
+      body.dark .edu-card {
+        background: rgba(20, 32, 50, 0.6);
+        border-color: rgba(77, 158, 232, 0.1);
+      }
+      .edu-card:hover {
+        border-color: #1565c0;
+        box-shadow: 0 6px 22px rgba(21, 101, 192, 0.1);
+        transform: translateY(-2px);
+      }
+      body.dark .edu-card:hover {
+        border-color: #4d9ee8;
+        box-shadow: 0 6px 22px rgba(77, 158, 232, 0.12);
+      }
+      .edu-degree {
+        font-size: 14px;
+        font-weight: 600;
+        color: #0f2d4a;
+        line-height: 1.45;
+        margin-bottom: 6px;
+        transition: color 0.3s;
+      }
+      body.dark .edu-degree {
+        color: #e6edf3;
+      }
+      .edu-school {
+        font-size: 13px;
+        color: #1565c0;
+        font-family: "DM Mono", monospace;
+        margin-bottom: 4px;
+        transition: color 0.3s;
+      }
+      body.dark .edu-school {
+        color: #4d9ee8;
+      }
+      .edu-date {
+        font-size: 12px;
+        color: #6b8fa8;
+        font-family: "DM Mono", monospace;
+        transition: color 0.3s;
+      }
+      body.dark .edu-date {
+        color: #586069;
+      }
+
       /* EXPERIENCE */
       #experience {
         background: #eef4fa;
@@ -1041,11 +1213,19 @@
             <a href="#kpis" data-en="Impact" data-gr="Επιτεύγματα">Impact</a>
           </li>
           <li>
+            <a href="#projects" data-en="Projects" data-gr="Έργα">Projects</a>
+          </li>
+          <li>
             <a href="#skills" data-en="Skills" data-gr="Δεξιότητες">Skills</a>
           </li>
           <li>
             <a href="#experience" data-en="Experience" data-gr="Εμπειρία"
               >Experience</a
+            >
+          </li>
+          <li>
+            <a href="#education" data-en="Education" data-gr="Εκπαίδευση"
+              >Education</a
             >
           </li>
           <li>
@@ -1104,6 +1284,14 @@
             data-gr="LinkedIn"
             >LinkedIn Profile</a
           >
+          <a
+            href="assets/ioannis-lagos-cv.pdf"
+            target="_blank"
+            class="btn-secondary"
+            data-en="Download CV"
+            data-gr="Κατέβασμα CV"
+            >Download CV</a
+          >
         </div>
       </div>
     </section>
@@ -1150,11 +1338,11 @@
             </div>
           </div>
           <div class="kpi-card">
-            <div class="kpi-number">4</div>
+            <div class="kpi-number">5</div>
             <div
               class="kpi-label"
               data-en="Enterprise FMCG brands onboarded on retail promotional platform with independent campaign networks"
-              data-gr="Project δημιουργίας δικτύων λιανικής με ενσωμάτωση προωθητικών ενεργειών από μεγάλα brands"
+              data-gr="Enterprise FMCG brands ενσωματωμένα σε πλατφόρμα λιανικής με ανεξάρτητα δίκτυα προωθητικών ενεργειών"
             >
               Enterprise FMCG brands onboarded on retail promotional platform
               with independent campaign networks
@@ -1218,13 +1406,13 @@
               production environments stable.
             </p>
             <p
-              data-en="Over the past 4+ years I've scaled a major enterprise client's network by +189%, owned the full lifecycle of 9 sales networks and led the technical rollout of a new SaaS platform across multiple enterprise deployments."
-              data-gr="Τα τελευταία 4+ χρόνια: ανέπτυξα το δίκτυο μεγάλου εταιρικού πελάτη κατά +189%, διαχειρίστηκα τον πλήρη κύκλο λειτουργίας 9 δικτύων πωλήσεων και συμμετείχα στην τεχνική υλοποίηση νέας SaaS πλατφόρμας σε πολλαπλά enterprise deployments."
+              data-en="Over the past 4+ years I've scaled a major enterprise client's network by +189%, owned the full lifecycle of 9 sales networks, onboarded 5 enterprise FMCG brands and led the technical rollout of a new SaaS platform across multiple enterprise deployments."
+              data-gr="Τα τελευταία 4+ χρόνια: ανέπτυξα το δίκτυο μεγάλου εταιρικού πελάτη κατά +189%, διαχειρίστηκα τον πλήρη κύκλο λειτουργίας 9 δικτύων πωλήσεων, ενσωμάτωσα 5 enterprise FMCG brands και συμμετείχα στην τεχνική υλοποίηση νέας SaaS πλατφόρμας σε πολλαπλά enterprise deployments."
             >
               Over the past 4+ years I've scaled a major enterprise client's
-              network by +189%, owned the full lifecycle of 9 sales networks and
-              led the technical rollout of a new SaaS platform across multiple
-              enterprise deployments.
+              network by +189%, owned the full lifecycle of 9 sales networks,
+              onboarded 5 enterprise FMCG brands and led the technical rollout
+              of a new SaaS platform across multiple enterprise deployments.
             </p>
             <p
               data-en="Currently deepening my SQL and API skills through hands-on production work and ongoing self-study."
@@ -1375,6 +1563,85 @@
               ><span class="tag">HTML/CSS/JS</span><span class="tag">Git</span>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container">
+        <p
+          class="section-label"
+          data-en="// projects"
+          data-gr="// ΕΡΓΑ"
+        >
+          // projects
+        </p>
+        <h2
+          class="section-title"
+          data-en="Side projects"
+          data-gr="Προσωπικά έργα"
+        >
+          Side projects
+        </h2>
+        <p
+          class="section-desc"
+          data-en="Hands-on builds that connect my product ops background with front-end development — crafted in Cursor alongside my day-to-day platform work."
+          data-gr="Πρακτικά projects που συνδέουν το product ops background μου με front-end development — φτιαγμένα στο Cursor, παράλληλα με τη δουλειά μου σε πλατφόρμες."
+        >
+          Hands-on builds that connect my product ops background with front-end
+          development — crafted in Cursor alongside my day-to-day platform work.
+        </p>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-icon">&#9749;</div>
+            <h3 class="project-name">Le Café</h3>
+            <p
+              class="project-desc"
+              data-en="A responsive café landing experience with menu browsing, warm hospitality-focused UI and mobile-first layout — inspired by the retail &amp; hospitality workflows I support daily in enterprise SaaS."
+              data-gr="Responsive landing page καφετέριας με περιήγηση μενού, ζεστό hospitality UI και mobile-first διάταξη — εμπνευσμένο από τα retail &amp; hospitality workflows που υποστηρίζω καθημερινά σε enterprise SaaS."
+            >
+              A responsive café landing experience with menu browsing, warm
+              hospitality-focused UI and mobile-first layout — inspired by the
+              retail &amp; hospitality workflows I support daily in enterprise
+              SaaS.
+            </p>
+            <div class="project-meta">
+              <span class="project-badge">HTML</span>
+              <span class="project-badge">CSS</span>
+              <span class="project-badge">JavaScript</span>
+              <span
+                class="project-badge"
+                data-en="Responsive"
+                data-gr="Responsive"
+                >Responsive</span
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-icon">&#128176;</div>
+            <h3 class="project-name">Πόσο Πληρώνω</h3>
+            <p
+              class="project-desc"
+              data-en="A Greek-first personal finance helper for tracking recurring expenses and comparing what you actually pay each month — turning everyday cost awareness into a clear, actionable view."
+              data-gr="Εφαρμογή προσωπικών οικονομικών με ελληνικό UI για παρακολούθηση επαναλαμβανόμενων εξόδων και σύγκριση του πραγματικού μηνιαίου κόστους — μετατρέποντας την ενημερότητα σε ξεκάθαρη, actionable εικόνα."
+            >
+              A Greek-first personal finance helper for tracking recurring
+              expenses and comparing what you actually pay each month — turning
+              everyday cost awareness into a clear, actionable view.
+            </p>
+            <div class="project-meta">
+              <span class="project-badge">HTML</span>
+              <span class="project-badge">CSS</span>
+              <span class="project-badge">JavaScript</span>
+              <span
+                class="project-badge"
+                data-en="Greek UX"
+                data-gr="Ελληνικό UI"
+                >Greek UX</span
+              >
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -1590,6 +1857,121 @@
               </li>
             </ul>
           </div>
+          <div class="timeline-item past">
+            <div class="timeline-header">
+              <div class="timeline-title">Retail Clerk</div>
+              <div
+                class="timeline-date"
+                data-en="May 2016 &mdash; May 2017"
+                data-gr="Μάιος 2016 &mdash; Μάιος 2017"
+              >
+                May 2016 &mdash; May 2017
+              </div>
+            </div>
+            <div
+              class="timeline-company"
+              data-en="Retail Management Greece &middot; Athens"
+              data-gr="Retail Management Greece &middot; Αθήνα"
+            >
+              Retail Management Greece &middot; Athens
+            </div>
+            <ul class="timeline-bullets">
+              <li
+                data-en="Front-line retail operations and customer service in a fast-paced store environment."
+                data-gr="Λιανικό εμπόριο και εξυπηρέτηση πελατών σε δυναμικό περιβάλλον καταστήματος."
+              >
+                Front-line retail operations and customer service in a fast-paced
+                store environment.
+              </li>
+            </ul>
+          </div>
+          <div class="timeline-item past">
+            <div class="timeline-header">
+              <div class="timeline-title">IT Support Technician</div>
+              <div
+                class="timeline-date"
+                data-en="Nov 2014 &mdash; Jul 2015"
+                data-gr="Νοέ 2014 &mdash; Ιούλ 2015"
+              >
+                Nov 2014 &mdash; Jul 2015
+              </div>
+            </div>
+            <div
+              class="timeline-company"
+              data-en="Droid Computers &middot; Athens"
+              data-gr="Droid Computers &middot; Αθήνα"
+            >
+              Droid Computers &middot; Athens
+            </div>
+            <ul class="timeline-bullets">
+              <li
+                data-en="Configured OS/software environments and equipment for end-user clients."
+                data-gr="Ρύθμιση λειτουργικών συστημάτων, λογισμικού και εξοπλισμού για τελικούς χρήστες."
+              >
+                Configured OS/software environments and equipment for end-user
+                clients.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <div class="container">
+        <p
+          class="section-label"
+          data-en="// education"
+          data-gr="// ΕΚΠΑΙΔΕΥΣΗ"
+        >
+          // education
+        </p>
+        <h2
+          class="section-title"
+          data-en="Learning path"
+          data-gr="Εκπαιδευτικό υπόβαθρο"
+        >
+          Learning path
+        </h2>
+        <p
+          class="section-desc"
+          data-en="Formal training in IT and programming, complementing a long operational career."
+          data-gr="Τυπική εκπαίδευση σε IT και προγραμματισμό, που συμπληρώνει μια μακρά επιχειρησιακή πορεία."
+        >
+          Formal training in IT and programming, complementing a long operational
+          career.
+        </p>
+        <div class="edu-grid">
+          <div class="edu-card">
+            <div
+              class="edu-degree"
+              data-en="Computer Programming"
+              data-gr="Προγραμματισμός Η/Υ"
+            >
+              Computer Programming
+            </div>
+            <div class="edu-school">Social Hackers Academy</div>
+            <div class="edu-date">2019 &mdash; 2020</div>
+          </div>
+          <div class="edu-card">
+            <div
+              class="edu-degree"
+              data-en="Vocational Diploma &mdash; Computer Network Application &amp; Office Automation Technician"
+              data-gr="Δίπλωμα ΙΕΚ &mdash; Τεχνικός Εφαρμογών Δικτύων Η/Υ &amp; Γραφείου"
+            >
+              Vocational Diploma &mdash; Computer Network Application &amp;
+              Office Automation Technician
+            </div>
+            <div
+              class="edu-school"
+              data-en="Vocational Training Institute of Aigaleo (IEK)"
+              data-gr="ΙΕΚ Αιγάλεω"
+            >
+              Vocational Training Institute of Aigaleo (IEK)
+            </div>
+            <div class="edu-date">2007 &mdash; 2008</div>
+          </div>
         </div>
       </div>
     </section>
@@ -1723,11 +2105,22 @@
             <a href="mailto:ioannislagos88@gmail.com" class="contact-link"
               >&#9993; ioannislagos88@gmail.com</a
             >
+            <a href="tel:+306940187907" class="contact-link"
+              >&#128222; +30 694 018 7907</a
+            >
             <a
               href="https://www.linkedin.com/in/ioannis-lagos"
               target="_blank"
               class="contact-link"
               >in LinkedIn</a
+            >
+            <a
+              href="assets/ioannis-lagos-cv.pdf"
+              target="_blank"
+              class="contact-link"
+              data-en="&#128196; CV (PDF)"
+              data-gr="&#128196; CV (PDF)"
+              >&#128196; CV (PDF)</a
             >
           </div>
         </div>
