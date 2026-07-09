@@ -794,6 +794,52 @@
         background: rgba(77, 158, 232, 0.08);
         border-color: rgba(77, 158, 232, 0.15);
       }
+      .project-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 4px;
+      }
+      .project-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 12.5px;
+        font-weight: 500;
+        color: #0f2d4a;
+        text-decoration: none;
+        padding: 7px 12px;
+        border-radius: 8px;
+        border: 1px solid rgba(21, 101, 192, 0.2);
+        background: rgba(255, 255, 255, 0.75);
+        transition: all 0.2s;
+      }
+      body.dark .project-link {
+        color: #e6edf3;
+        background: rgba(77, 158, 232, 0.08);
+        border-color: rgba(77, 158, 232, 0.2);
+      }
+      .project-link:hover {
+        border-color: #1565c0;
+        background: rgba(255, 255, 255, 0.95);
+      }
+      body.dark .project-link:hover {
+        border-color: #4d9ee8;
+        background: rgba(77, 158, 232, 0.15);
+      }
+      .project-link.primary {
+        background: #0f2d4a;
+        color: #fff;
+        border-color: #0f2d4a;
+      }
+      body.dark .project-link.primary {
+        background: #4d9ee8;
+        color: #0a0f1a;
+        border-color: #4d9ee8;
+      }
+      .project-link.primary:hover {
+        opacity: 0.9;
+      }
 
       /* EDUCATION */
       #education {
@@ -1595,16 +1641,15 @@
         <div class="projects-grid">
           <article class="project-card">
             <div class="project-icon">&#9749;</div>
-            <h3 class="project-name">Le Café</h3>
+            <h3 class="project-name">Le Café Athens</h3>
             <p
               class="project-desc"
-              data-en="A responsive café landing experience with menu browsing, warm hospitality-focused UI and mobile-first layout — inspired by the retail &amp; hospitality workflows I support daily in enterprise SaaS."
-              data-gr="Responsive landing page καφετέριας με περιήγηση μενού, ζεστό hospitality UI και mobile-first διάταξη — εμπνευσμένο από τα retail &amp; hospitality workflows που υποστηρίζω καθημερινά σε enterprise SaaS."
+              data-en="Website for a café in Athens — responsive landing page with menu, location info and hospitality-focused UI. Built as a standalone front-end project."
+              data-gr="Website καφετέριας στην Αθήνα — responsive landing page με μενού, πληροφορίες τοποθεσίας και hospitality UI. Αυτόνομο front-end project."
             >
-              A responsive café landing experience with menu browsing, warm
-              hospitality-focused UI and mobile-first layout — inspired by the
-              retail &amp; hospitality workflows I support daily in enterprise
-              SaaS.
+              Website for a café in Athens — responsive landing page with menu,
+              location info and hospitality-focused UI. Built as a standalone
+              front-end project.
             </p>
             <div class="project-meta">
               <span class="project-badge">HTML</span>
@@ -1617,18 +1662,38 @@
                 >Responsive</span
               >
             </div>
+            <div class="project-links">
+              <a
+                href="https://nmx88.github.io/lecafeathens_website/"
+                target="_blank"
+                rel="noopener"
+                class="project-link primary"
+                data-en="Live demo"
+                data-gr="Live demo"
+                >Live demo</a
+              >
+              <a
+                href="https://github.com/nmx88/lecafeathens_website"
+                target="_blank"
+                rel="noopener"
+                class="project-link"
+                data-en="GitHub"
+                data-gr="GitHub"
+                >GitHub</a
+              >
+            </div>
           </article>
           <article class="project-card">
             <div class="project-icon">&#128176;</div>
             <h3 class="project-name">Πόσο Πληρώνω</h3>
             <p
               class="project-desc"
-              data-en="A Greek-first personal finance helper for tracking recurring expenses and comparing what you actually pay each month — turning everyday cost awareness into a clear, actionable view."
-              data-gr="Εφαρμογή προσωπικών οικονομικών με ελληνικό UI για παρακολούθηση επαναλαμβανόμενων εξόδων και σύγκριση του πραγματικού μηνιαίου κόστους — μετατρέποντας την ενημερότητα σε ξεκάθαρη, actionable εικόνα."
+              data-en="Greek-first web app for tracking recurring expenses and understanding what you actually pay each month — clear, practical personal finance UX."
+              data-gr="Εφαρμογή με ελληνικό UI για παρακολούθηση επαναλαμβανόμενων εξόδων και κατανόηση του πραγματικού μηνιαίου κόστους — ξεκάθαρο, πρακτικό personal finance UX."
             >
-              A Greek-first personal finance helper for tracking recurring
-              expenses and comparing what you actually pay each month — turning
-              everyday cost awareness into a clear, actionable view.
+              Greek-first web app for tracking recurring expenses and
+              understanding what you actually pay each month — clear, practical
+              personal finance UX.
             </p>
             <div class="project-meta">
               <span class="project-badge">HTML</span>
@@ -1639,6 +1704,26 @@
                 data-en="Greek UX"
                 data-gr="Ελληνικό UI"
                 >Greek UX</span
+              >
+            </div>
+            <div class="project-links">
+              <a
+                href="https://nmx88.github.io/posoplirono/"
+                target="_blank"
+                rel="noopener"
+                class="project-link primary"
+                data-en="Live demo"
+                data-gr="Live demo"
+                >Live demo</a
+              >
+              <a
+                href="https://github.com/nmx88/posoplirono"
+                target="_blank"
+                rel="noopener"
+                class="project-link"
+                data-en="GitHub"
+                data-gr="GitHub"
+                >GitHub</a
               >
             </div>
           </article>
